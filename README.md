@@ -85,7 +85,7 @@ The first year's previous balance is your starting cash. After the last year, it
 
 Each input is collected by a helper function that keeps asking until it gets a valid value. It catches two kinds of problems separately: text that isn't a number (such as `abc`, `$500` or `5,000`), and numbers that are zero or negative. Only the input that was wrong gets asked again.
 
-## Future Improvements
+## Future Improvements to consider
 
 - Yearly growth rates for income and expenses
 - A warning for any year where the balance goes negative
