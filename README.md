@@ -91,8 +91,4 @@ Each input is collected by a helper function that keeps asking until it gets a v
 
 ## Author
 
-Your Name
-
-## License
-
-Add a license of your choice (for example, MIT) or remove this section.
+Nickaan Kalkhoran
