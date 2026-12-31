@@ -1,3 +1,7 @@
+## Author
+
+Nickaan Kalkhoran
+
 # Cash Flow Calculator
 
 A simple command-line program written in Python that calculates yearly cash flow over any number of years. Enter your starting cash, yearly income and yearly expenses, and the program shows a year-by-year summary with your net cash flow, running balance and overall totals.
@@ -88,7 +92,3 @@ Each input is collected by a helper function that keeps asking until it gets a v
 - Net present value (NPV) using a discount rate
 - Allow zero for starting cash and expenses
 - Export results to a CSV file
-
-## Author
-
-Nickaan Kalkhoran
