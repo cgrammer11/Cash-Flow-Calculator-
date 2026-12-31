@@ -11,7 +11,7 @@ A simple command-line program written in Python that calculates yearly cash flow
 
 ## Requirements
 
-- Python 3.6 or newer (the program uses f-strings)
+- Python 3.6 or newer 
 - No external libraries needed
 
 ## How to Run
